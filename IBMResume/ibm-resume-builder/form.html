@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResumeGen - Single Page Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+  <div id="main-container">
+    <div id="form-container">
+      
+      <section id="personal-info" class="form-page">
+        <h2>Personal Information</h2>
+        <form id="personalForm">
+          <div class="form-group">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="position">Position:</label>
+            <input type="text" id="position" name="position" required>
+          </div>
+
+          <div class="form-buttons">
+            <button type="button" id="nextToSummary">Next</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="summary" class="form-page hidden">
+        <h2>Professional Summary</h2>
+        <form id="summaryForm">
+          <div class="form-group">
+            <label for="summaryText">Summary:</label>
+            <textarea id="summaryText" name="summaryText"></textarea>
+          </div>
+          
+          <div class="form-buttons">
+            <button type="button" id="backToPersonal" class="back-btn">Back</button>
+            <button type="button" id="nextToExperience">Next</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="experience" class="form-page hidden">
+        <h2>Work Experience</h2>
+        <form id="experienceForm">
+          <div class="form-group">
+            <label for="jobTitle">Job Title:</label>
+            <input type="text" id="jobTitle" name="jobTitle">
+          </div>
+
+          <div class="form-group">
+            <label for="company">Company:</label>
+            <input type="text" id="company" name="company">
+          </div>
+
+          <div class="form-group">
+            <label for="duration">Duration:</label>
+            <input type="text" id="duration" name="duration">
+          </div>
+
+          <div class="form-group">
+            <label for="description">Description:</label>
+            <textarea id="description" name="description"></textarea>
+          </div>
+          
+          <div class="form-buttons">
+            <button type="button" id="backToSummary" class="back-btn">Back</button>
+            <button type="button" id="nextToEducation">Next</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="education" class="form-page hidden">
+        <h2>Education</h2>
+        <form id="educationForm">
+          <div class="form-group">
+            <label for="degree">Degree:</label>
+            <input type="text" id="degree" name="degree">
+          </div>
+
+          <div class="form-group">
+            <label for="institution">Institution:</label>
+            <input type="text" id="institution" name="institution">
+          </div>
+
+          <div class="form-group">
+            <label for="year">Year:</label>
+            <input type="text" id="year" name="year">
+          </div>
+
+          <div class="form-buttons">
+            <button type="button" id="backToExperience" class="back-btn">Back</button>
+            <button type="button" id="generateResume">Generate Preview</button>
+          </div>
+        </form>
+      </section>
+
+    </div>
+
+    <div id="preview">
+      <div class="preview-header">
+        <h2 id="preview-name">Your Name Here</h2>
+        <p id="preview-contact">Contact information here</p>
+      </div>
+      
+      <div id="preview-summary" class="resume-section">
+        <h3 class="resume-section-title">Professional Summary</h3>
+        <p id="preview-summary-text"></p>
+      </div>
+
+      <div id="preview-work-experience" class="resume-section">
+        <h3 class="resume-section-title">Work Experience</h3>
+        </div>
+
+      <div id="preview-education" class="resume-section">
+        <h3 class="resume-section-title">Education</h3>
+        </div>
+      
+      <div class="form-buttons no-capture">
+          <button id="downloadResume">Download Resume</button>
+          <button id="downloadCertificate">Download Certificate</button>
+      </div>
+    </div>
+  </div>
+    
+  <div id="certificate-template" style="display: none;">
+      <div class="certificate-container">
+          <h1>Certificate of Completion</h1>
+          <p>This certifies that</p>
+          <h2 id="certificate-name">John Doe</h2>
+          <p>has successfully completed the Resume Building course.</p>
+          <p class="certificate-date">Date: <span id="certificate-date">August 7, 2025</span></p>
+          <div class="signature">
+              <p>Signed,</p>
+              <p>Your Name Here</p>
+          </div>
+      </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+  <script src="./watson-chat.js"></script>
+
+</body>
+</html>

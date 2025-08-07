@@ -1,0 +1,263 @@
+/* New CSS for a modern, dark theme with darker blue accent colors */
+:root {
+  --bg-dark: #1f1f2e;
+  --bg-light: #2c2c3d;
+  --primary-text: #e0e0e0;
+  --secondary-text: #a0a0a0;
+  --accent-color: #1a4d8d; /* A professional, dark blue */
+  --accent-color-dark: #0f2c52; /* A deeper navy blue for strong contrast */
+  --input-bg: #3c3c52;
+  --border-color: #555;
+  --hover-color: #1a4d8d;
+  --button-bg: #1a4d8d;
+  --button-text: #fff;
+}
+
+/* General Reset and Body */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: var(--bg-dark);
+  color: var(--primary-text);
+  padding: 2rem;
+}
+.bg{
+  background-color: var(--bg-dark);
+}
+
+/* Main Container for the Split Layout */
+#main-container {
+  display: flex;
+  gap: 3rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  background-color: var(--bg-dark);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Form Container */
+#form-container {
+  flex: 1;
+  padding: 3rem;
+  background-color: var(--bg-light);
+  border-radius: 20px;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+#form-container h2 {
+  font-size: 2.2rem;
+  font-weight: 300;
+  color: var(--primary-text);
+  margin-bottom: 2rem;
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 0.5rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--secondary-text);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  font-size: 1rem;
+  background-color: var(--input-bg);
+  color: var(--primary-text);
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 10px rgba(26, 77, 141, 0.3);
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.form-buttons button {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 25px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.form-buttons button.back-btn {
+  background-color: transparent;
+  border: 2px solid var(--accent-color);
+  color: var(--accent-color);
+}
+
+.form-buttons button:hover {
+  background-color: var(--hover-color);
+  transform: translateY(-2px);
+}
+
+.form-buttons button.back-btn:hover {
+  background-color: rgba(26, 77, 141, 0.1);
+  color: var(--hover-color);
+}
+
+/* Preview Section */
+#preview {
+  flex: 1;
+  padding: 3rem;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: #333;
+}
+
+.preview-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.preview-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--accent-color-dark);
+}
+
+.preview-header p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.resume-section {
+  margin-bottom: 2rem;
+}
+
+.resume-section-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--accent-color);
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.resume-item {
+  margin-bottom: 1rem;
+}
+
+.resume-item h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.resume-item p {
+  font-size: 1rem;
+  color: #666;
+}
+
+.resume-item ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  padding: 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Download button styling */
+#downloadResume, #downloadCertificate {
+  width: 100%;
+  margin-top: 1rem;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 25px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+#downloadResume:hover, #downloadCertificate:hover {
+  background-color: var(--hover-color);
+  transform: translateY(-2px);
+}
+
+/* Certificate Styles */
+.certificate-container {
+    width: 800px;
+    height: 600px;
+    padding: 50px;
+    border: 10px solid var(--accent-color);
+    background-color: #fff;
+    background-image: url('img.png');
+    background-size: cover;
+    text-align: center;
+    font-family: 'Times New Roman', serif;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    position: relative;
+    box-sizing: border-box;
+}
+
+.certificate-container h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 3rem;
+    color: var(--accent-color-dark);
+    margin-bottom: 20px;
+}
+
+.certificate-container p {
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.certificate-container h2#certificate-name {
+    font-family: 'Times New Roman', serif;
+    font-size: 3.5rem;
+    color: var(--accent-color-dark);
+    margin: 20px 0;
+    border-bottom: 2px solid var(--accent-color-dark);
+    display: inline-block;
+}
+
+.certificate-date {
+    font-style: italic;
+    margin-top: 30px;
+}
+
+.signature {
+    margin-top: 50px;
+    border-top: 1px solid #ccc;
+    display: inline-block;
+}
